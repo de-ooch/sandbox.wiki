@@ -20,7 +20,7 @@ public static <C extends Collection<?>> cleared(C collection)
 
 ## JSON API
 
- * There could be JSON-Views in addition to regular JSON classes (collectively called JSONesq), which map into JSONesq structures – both, reading and writing.
+ * There could be JSON-Views in addition to regular JSON classes (collectively called JSONesque), which map into JSONesque structures – both, reading and writing.
  * There should be an easy way to index a list of objects, i.e. to turn a list of objects into an index-object where each field's name is the value of the index-field in each of the original listed object and each field's value is the original object.
    This could be done with JSON-Views.
    What about duplicate keys? What about empty and none-string index-values?
